@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits - Agri Mart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f5;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* NAVBAR */
+        .nav {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            background: #2e7d32;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 6px;
+            margin: 0 5px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            background: #1b5e20;
+        }
+
+        #cart-count {
+            display: inline-block;
+            margin-left: 15px;
+            font-weight: bold;
+            color: #2e7d32;
+            font-size: 18px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+            margin-bottom: 30px;
+        }
+
+        /* PRODUCTS GRID */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h4 {
+            color: #388e3c;
+            margin: 10px 0;
+        }
+
+        p {
+            color: #333;
+            font-size: 14px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        /* QTY + CART */
+        .qty-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .qty-btn-minus,
+        .qty-btn-plus {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .qty-btn-minus:hover,
+        .qty-btn-plus:hover {
+            background: #1b5e20;
+        }
+
+        .qty {
+            width: 40px;
+            text-align: center;
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .add-to-cart {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 7px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .add-to-cart:hover {
+            background: #e68900;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <div class="nav">
+        <a href="home.html">HOME</a>
+        <a href="product.html">PRODUCTS</a>
+        <span id="cart-count">🛒 Cart: 0</span>
+    </div>
+
+    <h2>🍎 Fresh Fruits – Product Details & Prices</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h4>🍎 Apple</h4>
+            <img src="apple.jpg" alt="Apple">
+            <p>Crisp, sweet apples rich in vitamins.</p>
+            <p class="price">₹120 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>🍌 Banana</h4>
+            <img src="banana.jpg" alt="Banana">
+            <p>Naturally ripened bananas full of energy.</p>
+            <p class="price">₹50 per dozen</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>🍇 Grapes</h4>
+            <img src="grapes.jpg" alt="Grapes">
+            <p>Juicy seedless grapes for snacking.</p>
+            <p class="price">₹90 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>🍉 Watermelon</h4>
+            <img src="watermelon.jpg" alt="Watermelon">
+            <p>Refreshing and sweet watermelon.</p>
+            <p class="price">₹35 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>🥭 Mango</h4>
+            <img src="mango.jpg" alt="Mango">
+            <p>Farm-fresh ripe mangoes.</p>
+            <p class="price">₹150 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>🍊 Orange</h4>
+            <img src="orange.jpg" alt="Orange">
+            <p>Vitamin C rich oranges.</p>
+            <p class="price">₹80 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        let cartTotal = 0;
+
+        // PLUS
+        document.querySelectorAll(".qty-btn-plus").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qty = btn.previousElementSibling;
+                qty.value = parseInt(qty.value) + 1;
+            });
+        });
+
+        // MINUS
+        document.querySelectorAll(".qty-btn-minus").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qty = btn.nextElementSibling;
+                if (parseInt(qty.value) > 0) {
+                    qty.value = parseInt(qty.value) - 1;
+                }
+            });
+        });
+
+        // ADD TO CART
+        document.querySelectorAll(".add-to-cart").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qtyInput = btn.parentElement.querySelector(".qty");
+                let qty = parseInt(qtyInput.value);
+
+                if (qty > 0) {
+                    cartTotal += qty;
+                    document.getElementById("cart-count").innerText = "🛒 Cart: " + cartTotal;
+                    qtyInput.value = 0;
+                    alert("Item added to cart!");
+                } else {
+                    alert("Please select quantity!");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

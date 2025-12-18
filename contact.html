@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background: #0056b3;
+        }
+
+        .home-btn {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .home-btn a {
+            text-decoration: none;
+            color: white;
+            background: #28a745;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+        .home-btn a:hover {
+            background: #1e7e34;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="home-btn">
+            <a href="home.html">HOME PAGE</a>
+        </div>
+
+        <h2>CONTACT ME</h2>
+
+        <form>
+            NAME:
+            <input type="text" placeholder="Enter Name">
+            <br><br>
+
+            Email:
+            <input type="email" placeholder="Enter email">
+            <br><br>
+
+            Message:
+            <input type="text" placeholder="Enter your message here">
+            <br><br>
+
+            <input type="submit" value="Send Message">
+        </form>
+
+    </div>
+
+</body>
+</html>

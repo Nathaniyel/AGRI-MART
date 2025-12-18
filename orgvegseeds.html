@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Vegetable Seeds - Agri Mart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f5;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* NAVBAR */
+        .nav {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            background: #2e7d32;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 6px;
+            margin: 0 5px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            background: #1b5e20;
+        }
+
+        #cart-count {
+            display: inline-block;
+            margin-left: 15px;
+            font-weight: bold;
+            color: #2e7d32;
+            font-size: 18px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+            margin-bottom: 30px;
+        }
+
+        /* PRODUCTS GRID */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h4 {
+            color: #388e3c;
+            margin: 10px 0;
+        }
+
+        p {
+            color: #333;
+            font-size: 14px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        /* QTY + CART */
+        .qty-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .qty-btn-minus,
+        .qty-btn-plus {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .qty-btn-minus:hover,
+        .qty-btn-plus:hover {
+            background: #1b5e20;
+        }
+
+        .qty {
+            width: 40px;
+            text-align: center;
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .add-to-cart {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 7px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .add-to-cart:hover {
+            background: #e68900;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <div class="nav">
+        <a href="home.html">HOME</a>
+        <a href="product.html">PRODUCTS</a>
+        <span id="cart-count">🛒 Cart: 0</span>
+    </div>
+
+    <h2>🌿 Organic Vegetable Seeds – Product Details & Prices</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h4>Organic Tomato Seeds (Heirloom)</h4>
+            <img src="Organic Tomato Seeds (Heirloom).jpg" alt="Tomato Seeds">
+            <p>Pure heirloom seeds with high germination.</p>
+            <p class="price">₹1,200 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>Organic Brinjal Seeds</h4>
+            <img src="Organic Brinjal (Eggplant) Seeds.jpg" alt="Brinjal Seeds">
+            <p>Open-pollinated, non-GMO seeds.</p>
+            <p class="price">₹1,000 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>Organic Lady’s Finger Seeds</h4>
+            <img src="Organic Lady’s Finger (Okra) Seeds.jpg" alt="Okra Seeds">
+            <p>Disease-resistant and fast-growing.</p>
+            <p class="price">₹900 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>Organic Spinach Seeds</h4>
+            <img src="Organic Spinach (Palak) Seeds.jpg" alt="Spinach Seeds">
+            <p>Nutrient-rich seeds with quick harvest.</p>
+            <p class="price">₹1,600 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4>Organic Methi Seeds</h4>
+            <img src="Organic Methi (Fenugreek) Seeds.jpg" alt="Methi Seeds">
+            <p>Fast-growing fenugreek seeds.</p>
+            <p class="price">₹250 per kg</p>
+            <div class="qty-box">
+                <button class="qty-btn-minus">-</button>
+                <input type="text" class="qty" value="0" readonly>
+                <button class="qty-btn-plus">+</button>
+                <button class="add-to-cart">ADD</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        let cartTotal = 0;
+
+        document.querySelectorAll(".qty-btn-plus").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qty = btn.previousElementSibling;
+                qty.value = parseInt(qty.value) + 1;
+            });
+        });
+
+        document.querySelectorAll(".qty-btn-minus").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qty = btn.nextElementSibling;
+                if (parseInt(qty.value) > 0) {
+                    qty.value = parseInt(qty.value) - 1;
+                }
+            });
+        });
+
+        document.querySelectorAll(".add-to-cart").forEach(btn => {
+            btn.addEventListener("click", () => {
+                let qtyInput = btn.parentElement.querySelector(".qty");
+                let qty = parseInt(qtyInput.value);
+
+                if (qty > 0) {
+                    cartTotal += qty;
+                    document.getElementById("cart-count").innerText =
+                        "🛒 Cart: " + cartTotal;
+                    qtyInput.value = 0;
+                    alert("Item added to cart!");
+                } else {
+                    alert("Please select quantity!");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
